@@ -1,4 +1,4 @@
-## Bienvenidos a mi Wiki. 
+Bienvenidos a mi Wiki. 
 
 Podrán encontrar guias básicas.
 
